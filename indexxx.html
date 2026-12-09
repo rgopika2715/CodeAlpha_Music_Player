@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody Music Player</title>
+
+    <link rel="stylesheet" href="styleee.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h2><i class="fa-solid fa-music"></i> Melody</h2>
+            <p>Your Music, Your Mood</p>
+        </header>
+
+        <div class="player">
+
+            <!-- Album Cover -->
+            <div class="album-cover">
+                <div class="music-icon">
+                    <i class="fa-solid fa-headphones"></i>
+                </div>
+            </div>
+
+            <!-- Song Details -->
+            <div class="song-details">
+                <h2 id="song-title">Song Title</h2>
+                <p id="artist">Artist Name</p>
+            </div>
+
+            <!-- Audio -->
+            <audio id="audio"></audio>
+
+            <!-- Progress Bar -->
+            <div class="progress-area">
+                <input type="range" id="progress"
+                       value="0" min="0" max="100">
+
+                <div class="time">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+            </div>
+
+            <!-- Music Controls -->
+            <div class="controls">
+
+                <button id="prev" aria-label="Previous song">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+
+                <button id="play" class="play-btn"
+                        aria-label="Play music">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button id="next" aria-label="Next song">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+
+            </div>
+
+            <!-- Volume Control -->
+            <div class="volume">
+                <i class="fa-solid fa-volume-low"></i>
+
+                <input type="range" id="volume"
+                       min="0" max="1" step="0.01"
+                       value="0.7">
+
+                <i class="fa-solid fa-volume-high"></i>
+            </div>
+
+            <!-- Autoplay -->
+            <div class="autoplay">
+                <label>
+                    <input type="checkbox" id="autoplay" checked>
+                    Autoplay next song
+                </label>
+            </div>
+
+        </div>
+
+        <!-- Playlist -->
+        <div class="playlist">
+            <h3><i class="fa-solid fa-list"></i> My Playlist</h3>
+            <ul id="playlist"></ul>
+        </div>
+
+        <footer>
+            <p>Made with ❤️ by Gopika R| Melody Music Player</p>
+        </footer>
+
+    </div>
+
+    <script src="scripttt.js"></script>
+
+</body>
+</html>
